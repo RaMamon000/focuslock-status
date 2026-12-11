@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "source": "mac",
-  "updated_at": "2026-12-11T13:01:01+09:00",
+  "updated_at": "2026-12-11T13:24:43+09:00",
   "relock_hours": [
     0,
     19
@@ -12,7 +12,7 @@
     },
     "timebox_plan": {
       "met_at": "2026-12-11T10:47:11+09:00",
-      "count": 3,
+      "count": 4,
       "required": 2
     },
     "growth_weekly": {
